@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-13T20:30:55.495700",
+  "timestamp": "2026-12-14T22:55:19.094544",
   "total_pairs": 287,
   "total_api_requests": 287,
-  "yesterday_date": "2026-12-12",
+  "yesterday_date": "2026-12-13",
   "statistics": {
     "updated": 285,
     "already_current": 0,
@@ -11,1432 +11,864 @@
     "no_local_data": 0,
     "no_last_date": 0,
     "total_new_rows": 285,
-    "total_existing_rows": 2019829
+    "total_existing_rows": 2020114
   },
   "results": {
-    "BYN/USD": {
-      "symbol": "BYN/USD",
+    "JPY/EUR": {
+      "symbol": "JPY/EUR",
       "status": "updated",
-      "existing_rows": 2960,
+      "existing_rows": 5648,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "ZAR/USD": {
-      "symbol": "ZAR/USD",
-      "status": "updated",
-      "existing_rows": 9842,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "GBP/USD": {
-      "symbol": "GBP/USD",
-      "status": "updated",
-      "existing_rows": 6121,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/ILS": {
-      "symbol": "USD/ILS",
-      "status": "updated",
-      "existing_rows": 6115,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "GBP/NZD": {
-      "symbol": "GBP/NZD",
-      "status": "updated",
-      "existing_rows": 12332,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "BHD/INR": {
-      "symbol": "BHD/INR",
-      "status": "updated",
-      "existing_rows": 8555,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/SLE": {
-      "symbol": "USD/SLE",
-      "status": "updated",
-      "existing_rows": 367,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/NZD": {
-      "symbol": "USD/NZD",
-      "status": "updated",
-      "existing_rows": 12299,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "BGN/RUB": {
-      "symbol": "BGN/RUB",
-      "status": "updated",
-      "existing_rows": 2873,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "MYR/USD": {
-      "symbol": "MYR/USD",
-      "status": "updated",
-      "existing_rows": 5923,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/DOP": {
-      "symbol": "USD/DOP",
-      "status": "updated",
-      "existing_rows": 8560,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/GHS": {
-      "symbol": "USD/GHS",
-      "status": "updated",
-      "existing_rows": 9199,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/JPY": {
-      "symbol": "USD/JPY",
-      "status": "updated",
-      "existing_rows": 10254,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "ILS/UYU": {
-      "symbol": "ILS/UYU",
-      "status": "updated",
-      "existing_rows": 3156,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/SBD": {
-      "symbol": "USD/SBD",
-      "status": "updated",
-      "existing_rows": 367,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/BSD": {
-      "symbol": "USD/BSD",
-      "status": "updated",
-      "existing_rows": 7717,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "AUD/JPY": {
-      "symbol": "AUD/JPY",
-      "status": "updated",
-      "existing_rows": 12323,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/BRL": {
-      "symbol": "USD/BRL",
-      "status": "updated",
-      "existing_rows": 9533,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/BGN": {
-      "symbol": "USD/BGN",
-      "status": "updated",
-      "existing_rows": 8814,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "CHF/CAD": {
-      "symbol": "CHF/CAD",
-      "status": "updated",
-      "existing_rows": 11833,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "IDR/USD": {
-      "symbol": "IDR/USD",
-      "status": "updated",
-      "existing_rows": 6537,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "GIP/USD": {
-      "symbol": "GIP/USD",
-      "status": "updated",
-      "existing_rows": 367,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     },
     "USD/GMD": {
       "symbol": "USD/GMD",
       "status": "updated",
-      "existing_rows": 8797,
+      "existing_rows": 8798,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/LAK": {
-      "symbol": "USD/LAK",
-      "status": "updated",
-      "existing_rows": 6079,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/GYD": {
-      "symbol": "USD/GYD",
-      "status": "updated",
-      "existing_rows": 3860,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/HTG": {
-      "symbol": "USD/HTG",
-      "status": "updated",
-      "existing_rows": 8523,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/LBP": {
-      "symbol": "USD/LBP",
-      "status": "updated",
-      "existing_rows": 6083,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/THB": {
-      "symbol": "USD/THB",
-      "status": "updated",
-      "existing_rows": 6743,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/KMF": {
-      "symbol": "USD/KMF",
-      "status": "updated",
-      "existing_rows": 5649,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/GEL": {
-      "symbol": "USD/GEL",
-      "status": "updated",
-      "existing_rows": 602,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "GBP/NPR": {
-      "symbol": "GBP/NPR",
-      "status": "updated",
-      "existing_rows": 2857,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/JOD": {
-      "symbol": "USD/JOD",
-      "status": "updated",
-      "existing_rows": 10208,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/BDT": {
-      "symbol": "USD/BDT",
-      "status": "updated",
-      "existing_rows": 6125,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "FJD/USD": {
-      "symbol": "FJD/USD",
-      "status": "updated",
-      "existing_rows": 5483,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "AUD/GBP": {
-      "symbol": "AUD/GBP",
-      "status": "updated",
-      "existing_rows": 11825,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "JOD/USD": {
-      "symbol": "JOD/USD",
-      "status": "updated",
-      "existing_rows": 5070,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "DKK/USD": {
-      "symbol": "DKK/USD",
-      "status": "updated",
-      "existing_rows": 9836,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "CAD/USD": {
-      "symbol": "CAD/USD",
-      "status": "updated",
-      "existing_rows": 9850,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/BOB": {
-      "symbol": "USD/BOB",
-      "status": "updated",
-      "existing_rows": 8245,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/LRD": {
-      "symbol": "USD/LRD",
-      "status": "updated",
-      "existing_rows": 4396,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "EUR/GEL": {
-      "symbol": "EUR/GEL",
-      "status": "updated",
-      "existing_rows": 583,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/CRC": {
-      "symbol": "USD/CRC",
-      "status": "updated",
-      "existing_rows": 8569,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "THB/USD": {
-      "symbol": "THB/USD",
-      "status": "updated",
-      "existing_rows": 5966,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "ILS/COP": {
-      "symbol": "ILS/COP",
-      "status": "updated",
-      "existing_rows": 3172,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "NIO/USD": {
-      "symbol": "NIO/USD",
-      "status": "updated",
-      "existing_rows": 6106,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "NZD/AUD": {
-      "symbol": "NZD/AUD",
-      "status": "updated",
-      "existing_rows": 11825,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "IDR/EUR": {
-      "symbol": "IDR/EUR",
-      "status": "updated",
-      "existing_rows": 4943,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/CVE": {
-      "symbol": "USD/CVE",
-      "status": "updated",
-      "existing_rows": 6071,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/EGP": {
-      "symbol": "USD/EGP",
-      "status": "updated",
-      "existing_rows": 10859,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "CAD/JPY": {
-      "symbol": "CAD/JPY",
-      "status": "updated",
-      "existing_rows": 11835,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/RON": {
-      "symbol": "USD/RON",
-      "status": "updated",
-      "existing_rows": 8561,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "AUD/CAD": {
-      "symbol": "AUD/CAD",
-      "status": "updated",
-      "existing_rows": 12322,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "CZK/USD": {
-      "symbol": "CZK/USD",
-      "status": "updated",
-      "existing_rows": 1881,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/AED": {
-      "symbol": "USD/AED",
-      "status": "updated",
-      "existing_rows": 9417,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "AUD/EUR": {
-      "symbol": "AUD/EUR",
-      "status": "updated",
-      "existing_rows": 10739,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "JPY/GBP": {
-      "symbol": "JPY/GBP",
-      "status": "updated",
-      "existing_rows": 6095,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/XCD": {
-      "symbol": "USD/XCD",
-      "status": "updated",
-      "existing_rows": 7735,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/HUF": {
-      "symbol": "USD/HUF",
-      "status": "updated",
-      "existing_rows": 8895,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "JOD/GBP": {
-      "symbol": "JOD/GBP",
-      "status": "updated",
-      "existing_rows": 3372,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "TRY/UAH": {
-      "symbol": "TRY/UAH",
-      "status": "updated",
-      "existing_rows": 2605,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/UGX": {
-      "symbol": "USD/UGX",
-      "status": "updated",
-      "existing_rows": 8374,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "EUR/NZD": {
-      "symbol": "EUR/NZD",
-      "status": "updated",
-      "existing_rows": 10736,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/KES": {
-      "symbol": "USD/KES",
-      "status": "updated",
-      "existing_rows": 6126,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "EUR/CAD": {
-      "symbol": "EUR/CAD",
-      "status": "updated",
-      "existing_rows": 6102,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "EUR/JPY": {
-      "symbol": "EUR/JPY",
-      "status": "updated",
-      "existing_rows": 12351,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/LYD": {
-      "symbol": "USD/LYD",
-      "status": "updated",
-      "existing_rows": 9242,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "PYG/USD": {
-      "symbol": "PYG/USD",
-      "status": "updated",
-      "existing_rows": 6105,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/NPR": {
-      "symbol": "USD/NPR",
-      "status": "updated",
-      "existing_rows": 4865,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "BMD/USD": {
-      "symbol": "BMD/USD",
-      "status": "updated",
-      "existing_rows": 5331,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/XOF": {
-      "symbol": "USD/XOF",
-      "status": "updated",
-      "existing_rows": 6120,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/ZAR": {
-      "symbol": "USD/ZAR",
-      "status": "updated",
-      "existing_rows": 10271,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/MOP": {
-      "symbol": "USD/MOP",
-      "status": "updated",
-      "existing_rows": 7937,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/MRU": {
-      "symbol": "USD/MRU",
-      "status": "updated",
-      "existing_rows": 2209,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/ZMW": {
-      "symbol": "USD/ZMW",
-      "status": "updated",
-      "existing_rows": 4163,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "GBP/CAD": {
-      "symbol": "GBP/CAD",
-      "status": "updated",
-      "existing_rows": 12343,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/TJS": {
-      "symbol": "USD/TJS",
-      "status": "updated",
-      "existing_rows": 5233,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "CHF/NZD": {
-      "symbol": "CHF/NZD",
-      "status": "updated",
-      "existing_rows": 9850,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/WST": {
-      "symbol": "USD/WST",
-      "status": "updated",
-      "existing_rows": 367,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "CAD/NZD": {
-      "symbol": "CAD/NZD",
-      "status": "updated",
-      "existing_rows": 11825,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "CNY/MNT": {
-      "symbol": "CNY/MNT",
-      "status": "updated",
-      "existing_rows": 2605,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "EUR/AOA": {
-      "symbol": "EUR/AOA",
-      "status": "updated",
-      "existing_rows": 583,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "CAD/GBP": {
-      "symbol": "CAD/GBP",
-      "status": "updated",
-      "existing_rows": 11833,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "JPY/CHF": {
-      "symbol": "JPY/CHF",
-      "status": "updated",
-      "existing_rows": 6137,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/MMK": {
-      "symbol": "USD/MMK",
-      "status": "updated",
-      "existing_rows": 6107,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/SCR": {
-      "symbol": "USD/SCR",
-      "status": "updated",
-      "existing_rows": 8746,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/KHR": {
-      "symbol": "USD/KHR",
-      "status": "updated",
-      "existing_rows": 6070,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "UYU/USD": {
-      "symbol": "UYU/USD",
-      "status": "updated",
-      "existing_rows": 5066,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/RUB": {
-      "symbol": "USD/RUB",
-      "status": "updated",
-      "existing_rows": 5926,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "CHF/JPY": {
-      "symbol": "CHF/JPY",
-      "status": "updated",
-      "existing_rows": 11834,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "NZD/CHF": {
-      "symbol": "NZD/CHF",
-      "status": "updated",
-      "existing_rows": 12335,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/CUP": {
-      "symbol": "USD/CUP",
-      "status": "updated",
-      "existing_rows": 7419,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "CAD/AUD": {
-      "symbol": "CAD/AUD",
-      "status": "updated",
-      "existing_rows": 11827,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/DJF": {
-      "symbol": "USD/DJF",
-      "status": "updated",
-      "existing_rows": 9580,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/EUR": {
-      "symbol": "USD/EUR",
-      "status": "updated",
-      "existing_rows": 12263,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/XAF": {
-      "symbol": "USD/XAF",
-      "status": "updated",
-      "existing_rows": 6105,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "COP/USD": {
-      "symbol": "COP/USD",
-      "status": "updated",
-      "existing_rows": 6096,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "CHF/GBP": {
-      "symbol": "CHF/GBP",
-      "status": "updated",
-      "existing_rows": 11831,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/SRD": {
-      "symbol": "USD/SRD",
-      "status": "updated",
-      "existing_rows": 367,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "CZK/PLN": {
-      "symbol": "CZK/PLN",
-      "status": "updated",
-      "existing_rows": 7727,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "KYD/USD": {
-      "symbol": "KYD/USD",
-      "status": "updated",
-      "existing_rows": 7622,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "AUD/CHF": {
-      "symbol": "AUD/CHF",
-      "status": "updated",
-      "existing_rows": 12338,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "IRR/USD": {
-      "symbol": "IRR/USD",
-      "status": "updated",
-      "existing_rows": 5264,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "CHF/AUD": {
-      "symbol": "CHF/AUD",
-      "status": "updated",
-      "existing_rows": 9852,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/NIO": {
-      "symbol": "USD/NIO",
-      "status": "updated",
-      "existing_rows": 6101,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "RUB/BRL": {
-      "symbol": "RUB/BRL",
-      "status": "updated",
-      "existing_rows": 3412,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "GBP/CHF": {
-      "symbol": "GBP/CHF",
-      "status": "updated",
-      "existing_rows": 12340,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "SGD/USD": {
-      "symbol": "SGD/USD",
-      "status": "updated",
-      "existing_rows": 9841,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/PGK": {
-      "symbol": "USD/PGK",
-      "status": "updated",
-      "existing_rows": 6057,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/RWF": {
-      "symbol": "USD/RWF",
-      "status": "updated",
-      "existing_rows": 6097,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "CAD/CHF": {
-      "symbol": "CAD/CHF",
-      "status": "updated",
-      "existing_rows": 11833,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/AMD": {
-      "symbol": "USD/AMD",
-      "status": "updated",
-      "existing_rows": 6795,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "UAH/KZT": {
-      "symbol": "UAH/KZT",
-      "status": "updated",
-      "existing_rows": 3920,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "EUR/MZN": {
-      "symbol": "EUR/MZN",
-      "status": "updated",
-      "existing_rows": 608,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "KWD/USD": {
-      "symbol": "KWD/USD",
-      "status": "updated",
-      "existing_rows": 3358,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/PHP": {
-      "symbol": "USD/PHP",
-      "status": "updated",
-      "existing_rows": 6110,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/NOK": {
-      "symbol": "USD/NOK",
-      "status": "updated",
-      "existing_rows": 12331,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "AED/USD": {
-      "symbol": "AED/USD",
-      "status": "updated",
-      "existing_rows": 5096,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "JPY/AUD": {
-      "symbol": "JPY/AUD",
-      "status": "updated",
-      "existing_rows": 6131,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/ARS": {
-      "symbol": "USD/ARS",
-      "status": "updated",
-      "existing_rows": 9521,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     },
     "USD/MVR": {
       "symbol": "USD/MVR",
       "status": "updated",
-      "existing_rows": 5715,
+      "existing_rows": 5716,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     },
-    "USD/CLP": {
-      "symbol": "USD/CLP",
+    "USD/AMD": {
+      "symbol": "USD/AMD",
       "status": "updated",
-      "existing_rows": 9528,
+      "existing_rows": 6796,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     },
-    "USD/SYP": {
-      "symbol": "USD/SYP",
+    "EUR/AOA": {
+      "symbol": "EUR/AOA",
       "status": "updated",
-      "existing_rows": 7739,
+      "existing_rows": 584,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     },
-    "CNY/CNH": {
-      "symbol": "CNY/CNH",
+    "USD/CRC": {
+      "symbol": "USD/CRC",
       "status": "updated",
-      "existing_rows": 592,
+      "existing_rows": 8570,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     },
-    "USD/KWD": {
-      "symbol": "USD/KWD",
+    "INR/BRL": {
+      "symbol": "INR/BRL",
       "status": "updated",
-      "existing_rows": 12410,
+      "existing_rows": 621,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/BIF": {
-      "symbol": "USD/BIF",
-      "status": "updated",
-      "existing_rows": 6066,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/BAM": {
-      "symbol": "USD/BAM",
-      "status": "updated",
-      "existing_rows": 577,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "TWD/USD": {
-      "symbol": "TWD/USD",
-      "status": "updated",
-      "existing_rows": 5727,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/TMT": {
-      "symbol": "USD/TMT",
-      "status": "updated",
-      "existing_rows": 3135,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "GEL/RUB": {
-      "symbol": "GEL/RUB",
-      "status": "updated",
-      "existing_rows": 3312,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/COP": {
-      "symbol": "USD/COP",
-      "status": "updated",
-      "existing_rows": 9760,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/MYR": {
-      "symbol": "USD/MYR",
-      "status": "updated",
-      "existing_rows": 12239,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/XPF": {
-      "symbol": "USD/XPF",
-      "status": "updated",
-      "existing_rows": 6114,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "NZD/CAD": {
-      "symbol": "NZD/CAD",
-      "status": "updated",
-      "existing_rows": 12320,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/TOP": {
-      "symbol": "USD/TOP",
-      "status": "updated",
-      "existing_rows": 367,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/MXN": {
-      "symbol": "USD/MXN",
-      "status": "updated",
-      "existing_rows": 9821,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/DKK": {
-      "symbol": "USD/DKK",
-      "status": "updated",
-      "existing_rows": 10257,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/UAH": {
-      "symbol": "USD/UAH",
-      "status": "updated",
-      "existing_rows": 6143,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "PEN/USD": {
-      "symbol": "PEN/USD",
-      "status": "updated",
-      "existing_rows": 5082,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     },
     "KWD/SGD": {
       "symbol": "KWD/SGD",
       "status": "updated",
-      "existing_rows": 608,
+      "existing_rows": 609,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     },
-    "USD/OMR": {
-      "symbol": "USD/OMR",
+    "AUD/EUR": {
+      "symbol": "AUD/EUR",
       "status": "updated",
-      "existing_rows": 10529,
+      "existing_rows": 10740,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "SHP/USD": {
-      "symbol": "SHP/USD",
-      "status": "updated",
-      "existing_rows": 2311,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/BZD": {
-      "symbol": "USD/BZD",
-      "status": "updated",
-      "existing_rows": 8239,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/MAD": {
-      "symbol": "USD/MAD",
-      "status": "updated",
-      "existing_rows": 9435,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     },
     "USD/BBD": {
       "symbol": "USD/BBD",
       "status": "updated",
-      "existing_rows": 8249,
+      "existing_rows": 8250,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     },
-    "BOB/USD": {
-      "symbol": "BOB/USD",
+    "BGN/RUB": {
+      "symbol": "BGN/RUB",
       "status": "updated",
-      "existing_rows": 5070,
+      "existing_rows": 2874,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     },
-    "USD/JMD": {
-      "symbol": "USD/JMD",
+    "JPY/NZD": {
+      "symbol": "JPY/NZD",
       "status": "updated",
-      "existing_rows": 12308,
+      "existing_rows": 6136,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     },
-    "CNY/USD": {
-      "symbol": "CNY/USD",
+    "USD/TOP": {
+      "symbol": "USD/TOP",
       "status": "updated",
-      "existing_rows": 6519,
+      "existing_rows": 368,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/AUD": {
-      "symbol": "USD/AUD",
-      "status": "updated",
-      "existing_rows": 12247,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "AFN/USD": {
-      "symbol": "AFN/USD",
-      "status": "updated",
-      "existing_rows": 2594,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "UAH/PLN": {
-      "symbol": "UAH/PLN",
-      "status": "updated",
-      "existing_rows": 6263,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/RSD": {
-      "symbol": "USD/RSD",
-      "status": "updated",
-      "existing_rows": 5246,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/SGD": {
-      "symbol": "USD/SGD",
-      "status": "updated",
-      "existing_rows": 10274,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "ILS/UAH": {
-      "symbol": "ILS/UAH",
-      "status": "updated",
-      "existing_rows": 3184,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/TZS": {
-      "symbol": "USD/TZS",
-      "status": "updated",
-      "existing_rows": 8362,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "KRW/USD": {
-      "symbol": "KRW/USD",
-      "status": "updated",
-      "existing_rows": 6085,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/LKR": {
-      "symbol": "USD/LKR",
-      "status": "updated",
-      "existing_rows": 11818,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "IQD/USD": {
-      "symbol": "IQD/USD",
-      "status": "updated",
-      "existing_rows": 2592,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/IDR": {
-      "symbol": "USD/IDR",
-      "status": "updated",
-      "existing_rows": 9993,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "RUB/AMD": {
-      "symbol": "RUB/AMD",
-      "status": "updated",
-      "existing_rows": 4923,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "RUB/USD": {
-      "symbol": "RUB/USD",
-      "status": "updated",
-      "existing_rows": 8232,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     },
     "KWD/EUR": {
       "symbol": "KWD/EUR",
       "status": "updated",
-      "existing_rows": 3360,
+      "existing_rows": 3361,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     },
-    "USD/MKD": {
-      "symbol": "USD/MKD",
+    "FJD/USD": {
+      "symbol": "FJD/USD",
       "status": "updated",
-      "existing_rows": 7311,
+      "existing_rows": 5484,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     },
-    "CHF/USD": {
-      "symbol": "CHF/USD",
+    "USD/KES": {
+      "symbol": "USD/KES",
       "status": "updated",
-      "existing_rows": 9837,
+      "existing_rows": 6127,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     },
-    "RUB/VND": {
-      "symbol": "RUB/VND",
+    "GBP/CAD": {
+      "symbol": "GBP/CAD",
       "status": "updated",
-      "existing_rows": 3923,
+      "existing_rows": 12344,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     },
-    "USD/ALL": {
-      "symbol": "USD/ALL",
+    "USD/ARS": {
+      "symbol": "USD/ARS",
       "status": "updated",
-      "existing_rows": 6089,
+      "existing_rows": 9522,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "EUR/AMD": {
+      "symbol": "EUR/AMD",
+      "status": "updated",
+      "existing_rows": 5384,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "ARS/USD": {
+      "symbol": "ARS/USD",
+      "status": "updated",
+      "existing_rows": 5938,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "KRW/USD": {
+      "symbol": "KRW/USD",
+      "status": "updated",
+      "existing_rows": 6086,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/BND": {
+      "symbol": "USD/BND",
+      "status": "updated",
+      "existing_rows": 8572,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "BRL/USD": {
+      "symbol": "BRL/USD",
+      "status": "updated",
+      "existing_rows": 5704,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/MXN": {
+      "symbol": "USD/MXN",
+      "status": "updated",
+      "existing_rows": 9822,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "NZD/GBP": {
+      "symbol": "NZD/GBP",
+      "status": "updated",
+      "existing_rows": 11823,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     },
     "USD/MZN": {
       "symbol": "USD/MZN",
       "status": "updated",
-      "existing_rows": 9141,
+      "existing_rows": 9142,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     },
-    "USD/BHD": {
-      "symbol": "USD/BHD",
+    "SAR/USD": {
+      "symbol": "SAR/USD",
       "status": "updated",
-      "existing_rows": 10568,
+      "existing_rows": 7709,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "KWD/USD": {
+      "symbol": "KWD/USD",
+      "status": "updated",
+      "existing_rows": 3359,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "PEN/USD": {
+      "symbol": "PEN/USD",
+      "status": "updated",
+      "existing_rows": 5083,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "CHF/AUD": {
+      "symbol": "CHF/AUD",
+      "status": "updated",
+      "existing_rows": 9853,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/ZAR": {
+      "symbol": "USD/ZAR",
+      "status": "updated",
+      "existing_rows": 10272,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "GHS/USD": {
+      "symbol": "GHS/USD",
+      "status": "updated",
+      "existing_rows": 5051,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "GBP/USD": {
+      "symbol": "GBP/USD",
+      "status": "updated",
+      "existing_rows": 6122,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "CHF/GBP": {
+      "symbol": "CHF/GBP",
+      "status": "updated",
+      "existing_rows": 11832,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "RUB/BRL": {
+      "symbol": "RUB/BRL",
+      "status": "updated",
+      "existing_rows": 3413,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/AFN": {
+      "symbol": "USD/AFN",
+      "status": "updated",
+      "existing_rows": 8284,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "CAD/NZD": {
+      "symbol": "CAD/NZD",
+      "status": "updated",
+      "existing_rows": 11826,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     },
     "CAD/COP": {
       "symbol": "CAD/COP",
       "status": "updated",
-      "existing_rows": 9760,
+      "existing_rows": 9761,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     },
-    "USD/VUV": {
-      "symbol": "USD/VUV",
+    "NZD/CHF": {
+      "symbol": "NZD/CHF",
       "status": "updated",
-      "existing_rows": 7968,
+      "existing_rows": 12336,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     },
-    "USD/PLN": {
-      "symbol": "USD/PLN",
+    "USD/KHR": {
+      "symbol": "USD/KHR",
       "status": "updated",
-      "existing_rows": 8891,
+      "existing_rows": 6071,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     },
-    "USD/ETB": {
-      "symbol": "USD/ETB",
+    "USD/BRL": {
+      "symbol": "USD/BRL",
       "status": "updated",
-      "existing_rows": 6037,
+      "existing_rows": 9534,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     },
-    "USD/MGA": {
-      "symbol": "USD/MGA",
+    "USD/XOF": {
+      "symbol": "USD/XOF",
       "status": "updated",
-      "existing_rows": 5919,
+      "existing_rows": 6121,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     },
-    "USD/GBP": {
-      "symbol": "USD/GBP",
+    "USD/HNL": {
+      "symbol": "USD/HNL",
       "status": "updated",
-      "existing_rows": 12250,
+      "existing_rows": 6117,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "NZD/JPY": {
-      "symbol": "NZD/JPY",
-      "status": "updated",
-      "existing_rows": 12335,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "IDR/GBP": {
-      "symbol": "IDR/GBP",
-      "status": "updated",
-      "existing_rows": 4979,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     },
     "USD/IRR": {
       "symbol": "USD/IRR",
       "status": "updated",
-      "existing_rows": 8041,
+      "existing_rows": 8042,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     },
-    "USD/CZK": {
-      "symbol": "USD/CZK",
+    "USD/ILS": {
+      "symbol": "USD/ILS",
       "status": "updated",
-      "existing_rows": 8929,
+      "existing_rows": 6116,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     },
-    "EGP/USD": {
-      "symbol": "EGP/USD",
+    "USD/MWK": {
+      "symbol": "USD/MWK",
       "status": "updated",
-      "existing_rows": 6543,
+      "existing_rows": 6118,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/CDF": {
+      "symbol": "USD/CDF",
+      "status": "updated",
+      "existing_rows": 4959,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/TJS": {
+      "symbol": "USD/TJS",
+      "status": "updated",
+      "existing_rows": 5234,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/MYR": {
+      "symbol": "USD/MYR",
+      "status": "updated",
+      "existing_rows": 12240,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "UAH/USD": {
+      "symbol": "UAH/USD",
+      "status": "updated",
+      "existing_rows": 5065,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "PYG/USD": {
+      "symbol": "PYG/USD",
+      "status": "updated",
+      "existing_rows": 6106,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "CHF/EUR": {
+      "symbol": "CHF/EUR",
+      "status": "updated",
+      "existing_rows": 10745,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/SOS": {
+      "symbol": "USD/SOS",
+      "status": "updated",
+      "existing_rows": 5991,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "UYU/USD": {
+      "symbol": "UYU/USD",
+      "status": "updated",
+      "existing_rows": 5067,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/DKK": {
+      "symbol": "USD/DKK",
+      "status": "updated",
+      "existing_rows": 10258,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "EUR/AZN": {
+      "symbol": "EUR/AZN",
+      "status": "updated",
+      "existing_rows": 6789,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "CAD/GBP": {
+      "symbol": "CAD/GBP",
+      "status": "updated",
+      "existing_rows": 11834,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/NOK": {
+      "symbol": "USD/NOK",
+      "status": "updated",
+      "existing_rows": 12332,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/PGK": {
+      "symbol": "USD/PGK",
+      "status": "updated",
+      "existing_rows": 6058,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "PLN/UAH": {
+      "symbol": "PLN/UAH",
+      "status": "updated",
+      "existing_rows": 2999,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/SEK": {
+      "symbol": "USD/SEK",
+      "status": "updated",
+      "existing_rows": 10260,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/HTG": {
+      "symbol": "USD/HTG",
+      "status": "updated",
+      "existing_rows": 8524,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/IQD": {
+      "symbol": "USD/IQD",
+      "status": "updated",
+      "existing_rows": 6076,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/CVE": {
+      "symbol": "USD/CVE",
+      "status": "updated",
+      "existing_rows": 6072,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/ISK": {
+      "symbol": "USD/ISK",
+      "status": "updated",
+      "existing_rows": 9140,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "BYN/USD": {
+      "symbol": "BYN/USD",
+      "status": "updated",
+      "existing_rows": 2961,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/MNT": {
+      "symbol": "USD/MNT",
+      "status": "updated",
+      "existing_rows": 8479,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "KWD/MYR": {
+      "symbol": "KWD/MYR",
+      "status": "updated",
+      "existing_rows": 3163,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "ILS/USD": {
+      "symbol": "ILS/USD",
+      "status": "updated",
+      "existing_rows": 5072,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/AED": {
+      "symbol": "USD/AED",
+      "status": "updated",
+      "existing_rows": 9418,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "IDR/GBP": {
+      "symbol": "IDR/GBP",
+      "status": "updated",
+      "existing_rows": 4980,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "HUF/EUR": {
+      "symbol": "HUF/EUR",
+      "status": "updated",
+      "existing_rows": 4872,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "NZD/EUR": {
+      "symbol": "NZD/EUR",
+      "status": "updated",
+      "existing_rows": 10737,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "ILS/UAH": {
+      "symbol": "ILS/UAH",
+      "status": "updated",
+      "existing_rows": 3185,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/LAK": {
+      "symbol": "USD/LAK",
+      "status": "updated",
+      "existing_rows": 6080,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "KYD/USD": {
+      "symbol": "KYD/USD",
+      "status": "updated",
+      "existing_rows": 7623,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "XDR/USD": {
+      "symbol": "XDR/USD",
+      "status": "updated",
+      "existing_rows": 368,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "CZK/PLN": {
+      "symbol": "CZK/PLN",
+      "status": "updated",
+      "existing_rows": 7728,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/DOP": {
+      "symbol": "USD/DOP",
+      "status": "updated",
+      "existing_rows": 8561,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/GHS": {
+      "symbol": "USD/GHS",
+      "status": "updated",
+      "existing_rows": 9200,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "BHD/INR": {
+      "symbol": "BHD/INR",
+      "status": "updated",
+      "existing_rows": 8556,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "DKK/USD": {
+      "symbol": "DKK/USD",
+      "status": "updated",
+      "existing_rows": 9837,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/BGN": {
+      "symbol": "USD/BGN",
+      "status": "updated",
+      "existing_rows": 8815,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/TMT": {
+      "symbol": "USD/TMT",
+      "status": "updated",
+      "existing_rows": 3136,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/UGX": {
+      "symbol": "USD/UGX",
+      "status": "updated",
+      "existing_rows": 8375,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "GBP/NZD": {
+      "symbol": "GBP/NZD",
+      "status": "updated",
+      "existing_rows": 12333,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/MGA": {
+      "symbol": "USD/MGA",
+      "status": "updated",
+      "existing_rows": 5920,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/TND": {
+      "symbol": "USD/TND",
+      "status": "updated",
+      "existing_rows": 6102,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "SGD/USD": {
+      "symbol": "SGD/USD",
+      "status": "updated",
+      "existing_rows": 9842,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/TWD": {
+      "symbol": "USD/TWD",
+      "status": "updated",
+      "existing_rows": 11200,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "RUB/VND": {
+      "symbol": "RUB/VND",
+      "status": "updated",
+      "existing_rows": 3924,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "ILS/COP": {
+      "symbol": "ILS/COP",
+      "status": "updated",
+      "existing_rows": 3173,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/RSD": {
+      "symbol": "USD/RSD",
+      "status": "updated",
+      "existing_rows": 5247,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "TJS/RUB": {
+      "symbol": "TJS/RUB",
+      "status": "updated",
+      "existing_rows": 2868,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/BZD": {
+      "symbol": "USD/BZD",
+      "status": "updated",
+      "existing_rows": 8240,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "GBP/CHF": {
+      "symbol": "GBP/CHF",
+      "status": "updated",
+      "existing_rows": 12341,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/WST": {
+      "symbol": "USD/WST",
+      "status": "updated",
+      "existing_rows": 368,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/GYD": {
+      "symbol": "USD/GYD",
+      "status": "updated",
+      "existing_rows": 3861,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/NAD": {
+      "symbol": "USD/NAD",
+      "status": "updated",
+      "existing_rows": 6127,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "HUF/USD": {
+      "symbol": "HUF/USD",
+      "status": "updated",
+      "existing_rows": 6117,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "PLN/USD": {
+      "symbol": "PLN/USD",
+      "status": "updated",
+      "existing_rows": 8892,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/ALL": {
+      "symbol": "USD/ALL",
+      "status": "updated",
+      "existing_rows": 6090,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "JPY/USD": {
+      "symbol": "JPY/USD",
+      "status": "updated",
+      "existing_rows": 7930,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/DZD": {
+      "symbol": "USD/DZD",
+      "status": "updated",
+      "existing_rows": 9221,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "GBP/EUR": {
+      "symbol": "GBP/EUR",
+      "status": "updated",
+      "existing_rows": 10747,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "JPY/GBP": {
+      "symbol": "JPY/GBP",
+      "status": "updated",
+      "existing_rows": 6096,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/AUD": {
+      "symbol": "USD/AUD",
+      "status": "updated",
+      "existing_rows": 12248,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     },
     "SDR/TRY": {
       "symbol": "SDR/TRY",
@@ -1444,847 +876,1207 @@
       "existing_rows": 2474,
       "new_rows": 0,
       "error": "Ошибка загрузки данных",
-      "range": "2026-03-26 - 2026-12-12"
+      "range": "2026-03-26 - 2026-12-13"
     },
-    "GHS/USD": {
-      "symbol": "GHS/USD",
+    "GEL/RUB": {
+      "symbol": "GEL/RUB",
       "status": "updated",
-      "existing_rows": 5050,
+      "existing_rows": 3313,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     },
-    "CHF/EUR": {
-      "symbol": "CHF/EUR",
+    "USD/RON": {
+      "symbol": "USD/RON",
       "status": "updated",
-      "existing_rows": 10744,
+      "existing_rows": 8562,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/UZS": {
-      "symbol": "USD/UZS",
-      "status": "updated",
-      "existing_rows": 5727,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/QAR": {
-      "symbol": "USD/QAR",
-      "status": "updated",
-      "existing_rows": 10561,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/PKR": {
-      "symbol": "USD/PKR",
-      "status": "updated",
-      "existing_rows": 6094,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/BND": {
-      "symbol": "USD/BND",
-      "status": "updated",
-      "existing_rows": 8571,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "KWD/MYR": {
-      "symbol": "KWD/MYR",
-      "status": "updated",
-      "existing_rows": 3162,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "GBP/JPY": {
-      "symbol": "GBP/JPY",
-      "status": "updated",
-      "existing_rows": 12343,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "JPY/EUR": {
-      "symbol": "JPY/EUR",
-      "status": "updated",
-      "existing_rows": 5647,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/TRY": {
-      "symbol": "USD/TRY",
-      "status": "updated",
-      "existing_rows": 9806,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/SEK": {
-      "symbol": "USD/SEK",
-      "status": "updated",
-      "existing_rows": 10259,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "AUD/NZD": {
-      "symbol": "AUD/NZD",
-      "status": "updated",
-      "existing_rows": 11825,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "NOK/USD": {
-      "symbol": "NOK/USD",
-      "status": "updated",
-      "existing_rows": 9844,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/YER": {
-      "symbol": "USD/YER",
-      "status": "updated",
-      "existing_rows": 5870,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "THB/GBP": {
-      "symbol": "THB/GBP",
-      "status": "updated",
-      "existing_rows": 6115,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/VES": {
-      "symbol": "USD/VES",
-      "status": "updated",
-      "existing_rows": 2407,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "CLP/USD": {
-      "symbol": "CLP/USD",
-      "status": "updated",
-      "existing_rows": 5086,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/CAD": {
-      "symbol": "USD/CAD",
-      "status": "updated",
-      "existing_rows": 11836,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/BWP": {
-      "symbol": "USD/BWP",
-      "status": "updated",
-      "existing_rows": 5982,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "MXN/USD": {
-      "symbol": "MXN/USD",
-      "status": "updated",
-      "existing_rows": 9686,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/AZN": {
-      "symbol": "USD/AZN",
-      "status": "updated",
-      "existing_rows": 5589,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/PEN": {
-      "symbol": "USD/PEN",
-      "status": "updated",
-      "existing_rows": 6785,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/MWK": {
-      "symbol": "USD/MWK",
-      "status": "updated",
-      "existing_rows": 6117,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "JPY/TRY": {
-      "symbol": "JPY/TRY",
-      "status": "updated",
-      "existing_rows": 624,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "SYP/USD": {
-      "symbol": "SYP/USD",
-      "status": "updated",
-      "existing_rows": 2494,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "PLN/USD": {
-      "symbol": "PLN/USD",
-      "status": "updated",
-      "existing_rows": 8891,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/STN": {
-      "symbol": "USD/STN",
-      "status": "updated",
-      "existing_rows": 367,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/NAD": {
-      "symbol": "USD/NAD",
-      "status": "updated",
-      "existing_rows": 6126,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "EUR/AZN": {
-      "symbol": "EUR/AZN",
-      "status": "updated",
-      "existing_rows": 6788,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "AZN/RUB": {
-      "symbol": "AZN/RUB",
-      "status": "updated",
-      "existing_rows": 3275,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/PAB": {
-      "symbol": "USD/PAB",
-      "status": "updated",
-      "existing_rows": 3622,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "SGD/KWD": {
-      "symbol": "SGD/KWD",
-      "status": "updated",
-      "existing_rows": 608,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/DZD": {
-      "symbol": "USD/DZD",
-      "status": "updated",
-      "existing_rows": 9220,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/PYG": {
-      "symbol": "USD/PYG",
-      "status": "updated",
-      "existing_rows": 9545,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/SOS": {
-      "symbol": "USD/SOS",
-      "status": "updated",
-      "existing_rows": 5990,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "INR/BRL": {
-      "symbol": "INR/BRL",
-      "status": "updated",
-      "existing_rows": 620,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/HNL": {
-      "symbol": "USD/HNL",
-      "status": "updated",
-      "existing_rows": 6116,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "HUF/EUR": {
-      "symbol": "HUF/EUR",
-      "status": "updated",
-      "existing_rows": 4871,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "SAR/USD": {
-      "symbol": "SAR/USD",
-      "status": "updated",
-      "existing_rows": 7708,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/IQD": {
-      "symbol": "USD/IQD",
-      "status": "updated",
-      "existing_rows": 6075,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/CHF": {
-      "symbol": "USD/CHF",
-      "status": "updated",
-      "existing_rows": 10260,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/MNT": {
-      "symbol": "USD/MNT",
-      "status": "updated",
-      "existing_rows": 8478,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "IDR/AUD": {
-      "symbol": "IDR/AUD",
-      "status": "updated",
-      "existing_rows": 5039,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "PHP/USD": {
-      "symbol": "PHP/USD",
-      "status": "updated",
-      "existing_rows": 6080,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "ARS/USD": {
-      "symbol": "ARS/USD",
-      "status": "updated",
-      "existing_rows": 5937,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "EUR/AUD": {
-      "symbol": "EUR/AUD",
-      "status": "updated",
-      "existing_rows": 10739,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/HKD": {
-      "symbol": "USD/HKD",
-      "status": "updated",
-      "existing_rows": 12315,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/KRW": {
-      "symbol": "USD/KRW",
-      "status": "updated",
-      "existing_rows": 6115,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "NZD/USD": {
-      "symbol": "NZD/USD",
-      "status": "updated",
-      "existing_rows": 10275,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "GBP/EUR": {
-      "symbol": "GBP/EUR",
-      "status": "updated",
-      "existing_rows": 10746,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "HKD/USD": {
-      "symbol": "HKD/USD",
-      "status": "updated",
-      "existing_rows": 9847,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/AFN": {
-      "symbol": "USD/AFN",
-      "status": "updated",
-      "existing_rows": 8283,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "EUR/TJS": {
-      "symbol": "EUR/TJS",
-      "status": "updated",
-      "existing_rows": 5275,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "XDR/USD": {
-      "symbol": "XDR/USD",
-      "status": "updated",
-      "existing_rows": 367,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "EUR/GBP": {
-      "symbol": "EUR/GBP",
-      "status": "updated",
-      "existing_rows": 10746,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "JPY/CAD": {
-      "symbol": "JPY/CAD",
-      "status": "updated",
-      "existing_rows": 6130,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "INR/USD": {
-      "symbol": "INR/USD",
-      "status": "updated",
-      "existing_rows": 6116,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/AOA": {
-      "symbol": "USD/AOA",
-      "status": "updated",
-      "existing_rows": 650,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "GBP/AUD": {
-      "symbol": "GBP/AUD",
-      "status": "updated",
-      "existing_rows": 12335,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "BRL/USD": {
-      "symbol": "BRL/USD",
-      "status": "updated",
-      "existing_rows": 5703,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "ILS/BGN": {
-      "symbol": "ILS/BGN",
-      "status": "updated",
-      "existing_rows": 3139,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/SVC": {
-      "symbol": "USD/SVC",
-      "status": "updated",
-      "existing_rows": 8573,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "TJS/RUB": {
-      "symbol": "TJS/RUB",
-      "status": "updated",
-      "existing_rows": 2867,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "NZD/GBP": {
-      "symbol": "NZD/GBP",
-      "status": "updated",
-      "existing_rows": 11822,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "IDR/CHF": {
-      "symbol": "IDR/CHF",
-      "status": "updated",
-      "existing_rows": 4969,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "JPY/NZD": {
-      "symbol": "JPY/NZD",
-      "status": "updated",
-      "existing_rows": 6135,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "JOD/EUR": {
-      "symbol": "JOD/EUR",
-      "status": "updated",
-      "existing_rows": 3361,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/TTD": {
-      "symbol": "USD/TTD",
-      "status": "updated",
-      "existing_rows": 8115,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/CNH": {
-      "symbol": "USD/CNH",
-      "status": "updated",
-      "existing_rows": 3644,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "EUR/USD": {
-      "symbol": "EUR/USD",
-      "status": "updated",
-      "existing_rows": 6098,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "TRY/USD": {
-      "symbol": "TRY/USD",
-      "status": "updated",
-      "existing_rows": 9670,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "HUF/USD": {
-      "symbol": "HUF/USD",
-      "status": "updated",
-      "existing_rows": 6116,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/LSL": {
-      "symbol": "USD/LSL",
-      "status": "updated",
-      "existing_rows": 6046,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/AWG": {
-      "symbol": "USD/AWG",
-      "status": "updated",
-      "existing_rows": 4772,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/KZT": {
-      "symbol": "USD/KZT",
-      "status": "updated",
-      "existing_rows": 8313,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "AUD/USD": {
-      "symbol": "AUD/USD",
-      "status": "updated",
-      "existing_rows": 12341,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/TND": {
-      "symbol": "USD/TND",
-      "status": "updated",
-      "existing_rows": 6101,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "VND/USD": {
-      "symbol": "VND/USD",
-      "status": "updated",
-      "existing_rows": 6082,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/GTQ": {
-      "symbol": "USD/GTQ",
-      "status": "updated",
-      "existing_rows": 9506,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/CDF": {
-      "symbol": "USD/CDF",
-      "status": "updated",
-      "existing_rows": 4958,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "EUR/AMD": {
-      "symbol": "EUR/AMD",
-      "status": "updated",
-      "existing_rows": 5383,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "PLN/UAH": {
-      "symbol": "PLN/UAH",
-      "status": "updated",
-      "existing_rows": 2998,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/MUR": {
-      "symbol": "USD/MUR",
-      "status": "updated",
-      "existing_rows": 8389,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "JPY/USD": {
-      "symbol": "JPY/USD",
-      "status": "updated",
-      "existing_rows": 7929,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/NGN": {
-      "symbol": "USD/NGN",
-      "status": "updated",
-      "existing_rows": 6109,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "FKP/USD": {
-      "symbol": "FKP/USD",
-      "status": "updated",
-      "existing_rows": 367,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/FJD": {
-      "symbol": "USD/FJD",
-      "status": "updated",
-      "existing_rows": 8109,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/GNF": {
-      "symbol": "USD/GNF",
-      "status": "updated",
-      "existing_rows": 6086,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "CAD/EUR": {
-      "symbol": "CAD/EUR",
-      "status": "updated",
-      "existing_rows": 10745,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/MDL": {
-      "symbol": "USD/MDL",
-      "status": "updated",
-      "existing_rows": 8252,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/SAR": {
-      "symbol": "USD/SAR",
-      "status": "updated",
-      "existing_rows": 13919,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/SDG": {
-      "symbol": "USD/SDG",
-      "status": "updated",
-      "existing_rows": 5072,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "NZD/EUR": {
-      "symbol": "NZD/EUR",
-      "status": "updated",
-      "existing_rows": 10736,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/TWD": {
-      "symbol": "USD/TWD",
-      "status": "updated",
-      "existing_rows": 11199,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "EUR/CHF": {
-      "symbol": "EUR/CHF",
-      "status": "updated",
-      "existing_rows": 12318,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "ILS/USD": {
-      "symbol": "ILS/USD",
-      "status": "updated",
-      "existing_rows": 5071,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/SZL": {
-      "symbol": "USD/SZL",
-      "status": "updated",
-      "existing_rows": 6104,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "MDL/RUB": {
-      "symbol": "MDL/RUB",
-      "status": "updated",
-      "existing_rows": 2855,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "USD/INR": {
-      "symbol": "USD/INR",
-      "status": "updated",
-      "existing_rows": 12304,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
-    },
-    "KGS/RUB": {
-      "symbol": "KGS/RUB",
-      "status": "updated",
-      "existing_rows": 2897,
-      "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     },
     "USD/UYU": {
       "symbol": "USD/UYU",
       "status": "updated",
-      "existing_rows": 9242,
+      "existing_rows": 9243,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     },
-    "USD/CNY": {
-      "symbol": "USD/CNY",
+    "COP/USD": {
+      "symbol": "COP/USD",
       "status": "updated",
-      "existing_rows": 12009,
+      "existing_rows": 6097,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/KMF": {
+      "symbol": "USD/KMF",
+      "status": "updated",
+      "existing_rows": 5650,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/MRU": {
+      "symbol": "USD/MRU",
+      "status": "updated",
+      "existing_rows": 2210,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "UAH/PLN": {
+      "symbol": "UAH/PLN",
+      "status": "updated",
+      "existing_rows": 6264,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/LYD": {
+      "symbol": "USD/LYD",
+      "status": "updated",
+      "existing_rows": 9243,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/GBP": {
+      "symbol": "USD/GBP",
+      "status": "updated",
+      "existing_rows": 12251,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/GNF": {
+      "symbol": "USD/GNF",
+      "status": "updated",
+      "existing_rows": 6087,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/SBD": {
+      "symbol": "USD/SBD",
+      "status": "updated",
+      "existing_rows": 368,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/DJF": {
+      "symbol": "USD/DJF",
+      "status": "updated",
+      "existing_rows": 9581,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "CNY/CNH": {
+      "symbol": "CNY/CNH",
+      "status": "updated",
+      "existing_rows": 593,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/VND": {
+      "symbol": "USD/VND",
+      "status": "updated",
+      "existing_rows": 8334,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "TRY/USD": {
+      "symbol": "TRY/USD",
+      "status": "updated",
+      "existing_rows": 9671,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "PHP/USD": {
+      "symbol": "PHP/USD",
+      "status": "updated",
+      "existing_rows": 6081,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "ZAR/USD": {
+      "symbol": "ZAR/USD",
+      "status": "updated",
+      "existing_rows": 9843,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "SYP/USD": {
+      "symbol": "SYP/USD",
+      "status": "updated",
+      "existing_rows": 2495,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "IDR/USD": {
+      "symbol": "IDR/USD",
+      "status": "updated",
+      "existing_rows": 6538,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/SRD": {
+      "symbol": "USD/SRD",
+      "status": "updated",
+      "existing_rows": 368,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "JPY/CAD": {
+      "symbol": "JPY/CAD",
+      "status": "updated",
+      "existing_rows": 6131,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "EUR/GBP": {
+      "symbol": "EUR/GBP",
+      "status": "updated",
+      "existing_rows": 10747,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "AUD/GBP": {
+      "symbol": "AUD/GBP",
+      "status": "updated",
+      "existing_rows": 11826,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/CAD": {
+      "symbol": "USD/CAD",
+      "status": "updated",
+      "existing_rows": 11837,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/ZMW": {
+      "symbol": "USD/ZMW",
+      "status": "updated",
+      "existing_rows": 4164,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/SAR": {
+      "symbol": "USD/SAR",
+      "status": "updated",
+      "existing_rows": 13920,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/BAM": {
+      "symbol": "USD/BAM",
+      "status": "updated",
+      "existing_rows": 578,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/LKR": {
+      "symbol": "USD/LKR",
+      "status": "updated",
+      "existing_rows": 11819,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "SGD/KWD": {
+      "symbol": "SGD/KWD",
+      "status": "updated",
+      "existing_rows": 609,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/SZL": {
+      "symbol": "USD/SZL",
+      "status": "updated",
+      "existing_rows": 6105,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "CHF/NZD": {
+      "symbol": "CHF/NZD",
+      "status": "updated",
+      "existing_rows": 9851,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/SGD": {
+      "symbol": "USD/SGD",
+      "status": "updated",
+      "existing_rows": 10275,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "GIP/USD": {
+      "symbol": "GIP/USD",
+      "status": "updated",
+      "existing_rows": 368,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/YER": {
+      "symbol": "USD/YER",
+      "status": "updated",
+      "existing_rows": 5871,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "UAH/KZT": {
+      "symbol": "UAH/KZT",
+      "status": "updated",
+      "existing_rows": 3921,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "AFN/USD": {
+      "symbol": "AFN/USD",
+      "status": "updated",
+      "existing_rows": 2595,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "AUD/JPY": {
+      "symbol": "AUD/JPY",
+      "status": "updated",
+      "existing_rows": 12324,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "JOD/GBP": {
+      "symbol": "JOD/GBP",
+      "status": "updated",
+      "existing_rows": 3373,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/VES": {
+      "symbol": "USD/VES",
+      "status": "updated",
+      "existing_rows": 2408,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "FKP/USD": {
+      "symbol": "FKP/USD",
+      "status": "updated",
+      "existing_rows": 368,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "AZN/RUB": {
+      "symbol": "AZN/RUB",
+      "status": "updated",
+      "existing_rows": 3276,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/UZS": {
+      "symbol": "USD/UZS",
+      "status": "updated",
+      "existing_rows": 5728,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "CHF/JPY": {
+      "symbol": "CHF/JPY",
+      "status": "updated",
+      "existing_rows": 11835,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/BSD": {
+      "symbol": "USD/BSD",
+      "status": "updated",
+      "existing_rows": 7718,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/VUV": {
+      "symbol": "USD/VUV",
+      "status": "updated",
+      "existing_rows": 7969,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/KWD": {
+      "symbol": "USD/KWD",
+      "status": "updated",
+      "existing_rows": 12411,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/COP": {
+      "symbol": "USD/COP",
+      "status": "updated",
+      "existing_rows": 9761,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/NZD": {
+      "symbol": "USD/NZD",
+      "status": "updated",
+      "existing_rows": 12300,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "AUD/NZD": {
+      "symbol": "AUD/NZD",
+      "status": "updated",
+      "existing_rows": 11826,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     },
     "ILS/PEN": {
       "symbol": "ILS/PEN",
       "status": "updated",
-      "existing_rows": 3166,
+      "existing_rows": 3167,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     },
-    "USD/ISK": {
-      "symbol": "USD/ISK",
+    "USD/CHF": {
+      "symbol": "USD/CHF",
       "status": "updated",
-      "existing_rows": 9139,
+      "existing_rows": 10261,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     },
-    "UAH/USD": {
-      "symbol": "UAH/USD",
+    "NZD/AUD": {
+      "symbol": "NZD/AUD",
       "status": "updated",
-      "existing_rows": 5064,
+      "existing_rows": 11826,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "EUR/MZN": {
+      "symbol": "EUR/MZN",
+      "status": "updated",
+      "existing_rows": 609,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "GBP/AUD": {
+      "symbol": "GBP/AUD",
+      "status": "updated",
+      "existing_rows": 12336,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/TZS": {
+      "symbol": "USD/TZS",
+      "status": "updated",
+      "existing_rows": 8363,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/UAH": {
+      "symbol": "USD/UAH",
+      "status": "updated",
+      "existing_rows": 6144,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/GTQ": {
+      "symbol": "USD/GTQ",
+      "status": "updated",
+      "existing_rows": 9507,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/MKD": {
+      "symbol": "USD/MKD",
+      "status": "updated",
+      "existing_rows": 7312,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "EUR/AUD": {
+      "symbol": "EUR/AUD",
+      "status": "updated",
+      "existing_rows": 10740,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/SDG": {
+      "symbol": "USD/SDG",
+      "status": "updated",
+      "existing_rows": 5073,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/PYG": {
+      "symbol": "USD/PYG",
+      "status": "updated",
+      "existing_rows": 9546,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "CHF/USD": {
+      "symbol": "CHF/USD",
+      "status": "updated",
+      "existing_rows": 9838,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "AED/USD": {
+      "symbol": "AED/USD",
+      "status": "updated",
+      "existing_rows": 5097,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/HKD": {
+      "symbol": "USD/HKD",
+      "status": "updated",
+      "existing_rows": 12316,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "EUR/JPY": {
+      "symbol": "EUR/JPY",
+      "status": "updated",
+      "existing_rows": 12352,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "JPY/AUD": {
+      "symbol": "JPY/AUD",
+      "status": "updated",
+      "existing_rows": 6132,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "JPY/CHF": {
+      "symbol": "JPY/CHF",
+      "status": "updated",
+      "existing_rows": 6138,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/PAB": {
+      "symbol": "USD/PAB",
+      "status": "updated",
+      "existing_rows": 3623,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/INR": {
+      "symbol": "USD/INR",
+      "status": "updated",
+      "existing_rows": 12305,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/RWF": {
+      "symbol": "USD/RWF",
+      "status": "updated",
+      "existing_rows": 6098,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/CZK": {
+      "symbol": "USD/CZK",
+      "status": "updated",
+      "existing_rows": 8930,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/BIF": {
+      "symbol": "USD/BIF",
+      "status": "updated",
+      "existing_rows": 6067,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "ILS/UYU": {
+      "symbol": "ILS/UYU",
+      "status": "updated",
+      "existing_rows": 3157,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "MYR/USD": {
+      "symbol": "MYR/USD",
+      "status": "updated",
+      "existing_rows": 5924,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "NZD/JPY": {
+      "symbol": "NZD/JPY",
+      "status": "updated",
+      "existing_rows": 12336,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/BDT": {
+      "symbol": "USD/BDT",
+      "status": "updated",
+      "existing_rows": 6126,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "IQD/USD": {
+      "symbol": "IQD/USD",
+      "status": "updated",
+      "existing_rows": 2593,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/PLN": {
+      "symbol": "USD/PLN",
+      "status": "updated",
+      "existing_rows": 8892,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/LRD": {
+      "symbol": "USD/LRD",
+      "status": "updated",
+      "existing_rows": 4397,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/JPY": {
+      "symbol": "USD/JPY",
+      "status": "updated",
+      "existing_rows": 10255,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/JMD": {
+      "symbol": "USD/JMD",
+      "status": "updated",
+      "existing_rows": 12309,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/NGN": {
+      "symbol": "USD/NGN",
+      "status": "updated",
+      "existing_rows": 6110,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/RUB": {
+      "symbol": "USD/RUB",
+      "status": "updated",
+      "existing_rows": 5927,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/AZN": {
+      "symbol": "USD/AZN",
+      "status": "updated",
+      "existing_rows": 5590,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/ETB": {
+      "symbol": "USD/ETB",
+      "status": "updated",
+      "existing_rows": 6038,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/LSL": {
+      "symbol": "USD/LSL",
+      "status": "updated",
+      "existing_rows": 6047,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "RUB/AMD": {
+      "symbol": "RUB/AMD",
+      "status": "updated",
+      "existing_rows": 4924,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/HUF": {
+      "symbol": "USD/HUF",
+      "status": "updated",
+      "existing_rows": 8896,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "AUD/CHF": {
+      "symbol": "AUD/CHF",
+      "status": "updated",
+      "existing_rows": 12339,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "GBP/NPR": {
+      "symbol": "GBP/NPR",
+      "status": "updated",
+      "existing_rows": 2858,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "EUR/NZD": {
+      "symbol": "EUR/NZD",
+      "status": "updated",
+      "existing_rows": 10737,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/MAD": {
+      "symbol": "USD/MAD",
+      "status": "updated",
+      "existing_rows": 9436,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/SLE": {
+      "symbol": "USD/SLE",
+      "status": "updated",
+      "existing_rows": 368,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/MMK": {
+      "symbol": "USD/MMK",
+      "status": "updated",
+      "existing_rows": 6108,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "NIO/USD": {
+      "symbol": "NIO/USD",
+      "status": "updated",
+      "existing_rows": 6107,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/MUR": {
+      "symbol": "USD/MUR",
+      "status": "updated",
+      "existing_rows": 8390,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "TRY/UAH": {
+      "symbol": "TRY/UAH",
+      "status": "updated",
+      "existing_rows": 2606,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/STN": {
+      "symbol": "USD/STN",
+      "status": "updated",
+      "existing_rows": 368,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "CAD/USD": {
+      "symbol": "CAD/USD",
+      "status": "updated",
+      "existing_rows": 9851,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/EGP": {
+      "symbol": "USD/EGP",
+      "status": "updated",
+      "existing_rows": 10860,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/CLP": {
+      "symbol": "USD/CLP",
+      "status": "updated",
+      "existing_rows": 9529,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "NZD/USD": {
+      "symbol": "NZD/USD",
+      "status": "updated",
+      "existing_rows": 10276,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "TWD/USD": {
+      "symbol": "TWD/USD",
+      "status": "updated",
+      "existing_rows": 5728,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "SHP/USD": {
+      "symbol": "SHP/USD",
+      "status": "updated",
+      "existing_rows": 2312,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/OMR": {
+      "symbol": "USD/OMR",
+      "status": "updated",
+      "existing_rows": 10530,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/BOB": {
+      "symbol": "USD/BOB",
+      "status": "updated",
+      "existing_rows": 8246,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "NOK/USD": {
+      "symbol": "NOK/USD",
+      "status": "updated",
+      "existing_rows": 9845,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "EUR/CAD": {
+      "symbol": "EUR/CAD",
+      "status": "updated",
+      "existing_rows": 6103,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/PHP": {
+      "symbol": "USD/PHP",
+      "status": "updated",
+      "existing_rows": 6111,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/AWG": {
+      "symbol": "USD/AWG",
+      "status": "updated",
+      "existing_rows": 4773,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "IRR/USD": {
+      "symbol": "IRR/USD",
+      "status": "updated",
+      "existing_rows": 5265,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "EUR/USD": {
+      "symbol": "EUR/USD",
+      "status": "updated",
+      "existing_rows": 6099,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "CAD/AUD": {
+      "symbol": "CAD/AUD",
+      "status": "updated",
+      "existing_rows": 11828,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "EGP/USD": {
+      "symbol": "EGP/USD",
+      "status": "updated",
+      "existing_rows": 6544,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "BMD/USD": {
+      "symbol": "BMD/USD",
+      "status": "updated",
+      "existing_rows": 5332,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "EUR/GEL": {
+      "symbol": "EUR/GEL",
+      "status": "updated",
+      "existing_rows": 584,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "CAD/CHF": {
+      "symbol": "CAD/CHF",
+      "status": "updated",
+      "existing_rows": 11834,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "CHF/CAD": {
+      "symbol": "CHF/CAD",
+      "status": "updated",
+      "existing_rows": 11834,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "ILS/BGN": {
+      "symbol": "ILS/BGN",
+      "status": "updated",
+      "existing_rows": 3140,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "CZK/USD": {
+      "symbol": "CZK/USD",
+      "status": "updated",
+      "existing_rows": 1882,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/THB": {
+      "symbol": "USD/THB",
+      "status": "updated",
+      "existing_rows": 6744,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/TRY": {
+      "symbol": "USD/TRY",
+      "status": "updated",
+      "existing_rows": 9807,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/KRW": {
+      "symbol": "USD/KRW",
+      "status": "updated",
+      "existing_rows": 6116,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/TTD": {
+      "symbol": "USD/TTD",
+      "status": "updated",
+      "existing_rows": 8116,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/FJD": {
+      "symbol": "USD/FJD",
+      "status": "updated",
+      "existing_rows": 8110,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "HKD/USD": {
+      "symbol": "HKD/USD",
+      "status": "updated",
+      "existing_rows": 9848,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "CAD/JPY": {
+      "symbol": "CAD/JPY",
+      "status": "updated",
+      "existing_rows": 11836,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/CUP": {
+      "symbol": "USD/CUP",
+      "status": "updated",
+      "existing_rows": 7420,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/LBP": {
+      "symbol": "USD/LBP",
+      "status": "updated",
+      "existing_rows": 6084,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/JOD": {
+      "symbol": "USD/JOD",
+      "status": "updated",
+      "existing_rows": 10209,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/SVC": {
+      "symbol": "USD/SVC",
+      "status": "updated",
+      "existing_rows": 8574,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "JPY/TRY": {
+      "symbol": "JPY/TRY",
+      "status": "updated",
+      "existing_rows": 625,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/XAF": {
+      "symbol": "USD/XAF",
+      "status": "updated",
+      "existing_rows": 6106,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "CNY/USD": {
+      "symbol": "CNY/USD",
+      "status": "updated",
+      "existing_rows": 6520,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "AUD/CAD": {
+      "symbol": "AUD/CAD",
+      "status": "updated",
+      "existing_rows": 12323,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/BTN": {
+      "symbol": "USD/BTN",
+      "status": "updated",
+      "existing_rows": 369,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/CNH": {
+      "symbol": "USD/CNH",
+      "status": "updated",
+      "existing_rows": 3645,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/EUR": {
+      "symbol": "USD/EUR",
+      "status": "updated",
+      "existing_rows": 12264,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "EUR/TJS": {
+      "symbol": "EUR/TJS",
+      "status": "updated",
+      "existing_rows": 5276,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "BOB/USD": {
+      "symbol": "BOB/USD",
+      "status": "updated",
+      "existing_rows": 5071,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "MDL/RUB": {
+      "symbol": "MDL/RUB",
+      "status": "updated",
+      "existing_rows": 2856,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "INR/USD": {
+      "symbol": "INR/USD",
+      "status": "updated",
+      "existing_rows": 6117,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "JOD/EUR": {
+      "symbol": "JOD/EUR",
+      "status": "updated",
+      "existing_rows": 3362,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "THB/GBP": {
+      "symbol": "THB/GBP",
+      "status": "updated",
+      "existing_rows": 6116,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/BWP": {
+      "symbol": "USD/BWP",
+      "status": "updated",
+      "existing_rows": 5983,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "CNY/MNT": {
+      "symbol": "CNY/MNT",
+      "status": "updated",
+      "existing_rows": 2606,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/NIO": {
+      "symbol": "USD/NIO",
+      "status": "updated",
+      "existing_rows": 6102,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/AOA": {
+      "symbol": "USD/AOA",
+      "status": "updated",
+      "existing_rows": 651,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/GEL": {
+      "symbol": "USD/GEL",
+      "status": "updated",
+      "existing_rows": 603,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "IDR/EUR": {
+      "symbol": "IDR/EUR",
+      "status": "updated",
+      "existing_rows": 4944,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     },
     "SDR/RUB": {
       "symbol": "SDR/RUB",
@@ -2292,23 +2084,231 @@
       "existing_rows": 4753,
       "new_rows": 0,
       "error": "Ошибка загрузки данных",
-      "range": "2026-03-26 - 2026-12-12"
+      "range": "2026-03-26 - 2026-12-13"
     },
-    "USD/VND": {
-      "symbol": "USD/VND",
+    "USD/PEN": {
+      "symbol": "USD/PEN",
       "status": "updated",
-      "existing_rows": 8333,
+      "existing_rows": 6786,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     },
-    "USD/BTN": {
-      "symbol": "USD/BTN",
+    "IDR/CHF": {
+      "symbol": "IDR/CHF",
       "status": "updated",
-      "existing_rows": 368,
+      "existing_rows": 4970,
       "new_rows": 1,
-      "last_date": "2026-12-05",
-      "range": "2026-12-05 - 2026-12-12"
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "CAD/EUR": {
+      "symbol": "CAD/EUR",
+      "status": "updated",
+      "existing_rows": 10746,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/XPF": {
+      "symbol": "USD/XPF",
+      "status": "updated",
+      "existing_rows": 6115,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "GBP/JPY": {
+      "symbol": "GBP/JPY",
+      "status": "updated",
+      "existing_rows": 12344,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "RUB/USD": {
+      "symbol": "RUB/USD",
+      "status": "updated",
+      "existing_rows": 8233,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "CLP/USD": {
+      "symbol": "CLP/USD",
+      "status": "updated",
+      "existing_rows": 5087,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "AUD/USD": {
+      "symbol": "AUD/USD",
+      "status": "updated",
+      "existing_rows": 12342,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/SYP": {
+      "symbol": "USD/SYP",
+      "status": "updated",
+      "existing_rows": 7740,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "MXN/USD": {
+      "symbol": "MXN/USD",
+      "status": "updated",
+      "existing_rows": 9687,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/QAR": {
+      "symbol": "USD/QAR",
+      "status": "updated",
+      "existing_rows": 10562,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "THB/USD": {
+      "symbol": "THB/USD",
+      "status": "updated",
+      "existing_rows": 5967,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "EUR/CHF": {
+      "symbol": "EUR/CHF",
+      "status": "updated",
+      "existing_rows": 12319,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "KGS/RUB": {
+      "symbol": "KGS/RUB",
+      "status": "updated",
+      "existing_rows": 2898,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/MOP": {
+      "symbol": "USD/MOP",
+      "status": "updated",
+      "existing_rows": 7938,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/NPR": {
+      "symbol": "USD/NPR",
+      "status": "updated",
+      "existing_rows": 4866,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "IDR/AUD": {
+      "symbol": "IDR/AUD",
+      "status": "updated",
+      "existing_rows": 5040,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/CNY": {
+      "symbol": "USD/CNY",
+      "status": "updated",
+      "existing_rows": 12010,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "NZD/CAD": {
+      "symbol": "NZD/CAD",
+      "status": "updated",
+      "existing_rows": 12321,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "VND/USD": {
+      "symbol": "VND/USD",
+      "status": "updated",
+      "existing_rows": 6083,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/PKR": {
+      "symbol": "USD/PKR",
+      "status": "updated",
+      "existing_rows": 6095,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/BHD": {
+      "symbol": "USD/BHD",
+      "status": "updated",
+      "existing_rows": 10569,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "JOD/USD": {
+      "symbol": "JOD/USD",
+      "status": "updated",
+      "existing_rows": 5071,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/MDL": {
+      "symbol": "USD/MDL",
+      "status": "updated",
+      "existing_rows": 8253,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/KZT": {
+      "symbol": "USD/KZT",
+      "status": "updated",
+      "existing_rows": 8314,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/XCD": {
+      "symbol": "USD/XCD",
+      "status": "updated",
+      "existing_rows": 7736,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/SCR": {
+      "symbol": "USD/SCR",
+      "status": "updated",
+      "existing_rows": 8747,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
+    },
+    "USD/IDR": {
+      "symbol": "USD/IDR",
+      "status": "updated",
+      "existing_rows": 9994,
+      "new_rows": 1,
+      "last_date": "2026-12-06",
+      "range": "2026-12-06 - 2026-12-13"
     }
   }
 }
